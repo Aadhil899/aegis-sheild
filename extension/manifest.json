@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Aegis Shield: live fake-media check",
+  "version": "2.0.0",
+  "description": "Pick a participant's video on a call and check it for face-swap and voice-clone cues. Analysis runs on your own computer.",
+  "minimum_chrome_version": "116",
+  "permissions": ["activeTab", "scripting", "storage"],
+  "host_permissions": ["http://127.0.0.1/*", "http://localhost/*"],
+  "background": { "service_worker": "background.js" },
+  "action": { "default_title": "Aegis Shield", "default_popup": "popup.html",
+              "default_icon": { "16": "icons/icon16.png", "32": "icons/icon32.png", "48": "icons/icon48.png" } },
+  "icons": { "16": "icons/icon16.png", "48": "icons/icon48.png", "128": "icons/icon128.png" }
+}

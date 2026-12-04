@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Aegis Shield</title>
+<style>
+  :root{color-scheme:light dark;--bg:#f2f4f5;--ink:#181c20;--mut:#4b535a;--rule:#c2c8cd;--teal:#0a6f80}
+  @media (prefers-color-scheme:dark){:root{--bg:#24282c;--ink:#e9ecee;--mut:#b0b8be;--rule:#394046;--teal:#5fc8d8}}
+  body{margin:0;width:320px;padding:16px;background:var(--bg);color:var(--ink);font:14px/1.45 system-ui,sans-serif}
+  h1{font:700 21px/1 system-ui;margin:0 0 10px;letter-spacing:.2px}
+  p{margin:6px 0;color:var(--mut)}
+  button{width:100%;padding:10px;border-radius:7px;border:1px solid var(--teal);background:var(--teal);color:#fff;font:700 14px system-ui;cursor:pointer;margin-top:8px}
+  button.q{background:transparent;color:var(--ink);border-color:var(--rule)}
+  input{width:100%;box-sizing:border-box;padding:7px 9px;border-radius:7px;border:1px solid var(--rule);background:transparent;color:var(--ink);font:13px system-ui}
+  .st{display:flex;gap:8px;align-items:center;margin:8px 0 12px}.d{width:10px;height:10px;border-radius:50%;background:#8a9299}.ok{background:#2f8f55}.bad{background:#c8324b}
+  label{font-weight:700;font-size:13px}
+</style></head><body>
+<h1>Aegis Shield</h1>
+<div class="st"><span class="d" id="d"></span><span id="s">Checking the local server…</span></div>
+<button id="pick">Pick a video on this page</button>
+<button class="q" id="stop">Stop checking</button>
+<p style="margin-top:14px"><label for="srv">Server address</label></p>
+<input id="srv" spellcheck="false">
+<p style="font-size:12px">Frames and sound go only to this address, which should be your own computer. Start the server with <b>python -m aegis.server</b>.</p>
+<script src="popup.js"></script>
+</body></html>
