@@ -1,0 +1,17 @@
+# Core (server, provenance, face pipeline, forensics)
+fastapi>=0.110
+uvicorn>=0.29
+python-multipart>=0.0.9
+numpy>=1.26
+scipy>=1.11
+opencv-python-headless>=4.9
+onnxruntime>=1.17
+onnx2torch>=1.5           # differentiable ArcFace used by photo protection
+Pillow>=10
+scikit-image>=0.22
+soundfile>=0.12
+cryptography>=42
+c2pa-python>=0.10
+imageio-ffmpeg>=0.4       # only needed if ffmpeg is not on PATH
+websockets>=12          # live analysis socket
+reportlab>=4.2          # Evidence Vault PDF reports

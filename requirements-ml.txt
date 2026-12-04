@@ -1,0 +1,9 @@
+# Shield + neural engines (PyTorch). Install CPU wheels unless you have a GPU:
+#   pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cpu
+torch>=2.2
+torchaudio>=2.2
+torchvision>=0.17     # must come from the same PyTorch release as torch
+onnx>=1.15
+onnx2torch>=1.5           # differentiable ArcFace
+facenet-pytorch>=2.5      # held-out identity encoder
+timm>=0.9                 # DFDC EfficientNet-B7
